@@ -1,0 +1,148 @@
+{
+  "versao": "arvore-v1",
+  "data_treino": "2026-11-29",
+  "algoritmo": "DecisionTreeClassifier",
+  "hiperparametros": {
+    "max_depth": 12,
+    "min_samples_leaf": 1
+  },
+  "metrica": "f1_macro",
+  "cv": {
+    "media": 0.9156,
+    "desvio": 0.0101,
+    "n_splits": 5
+  },
+  "teste": {
+    "f1_macro": 0.9264,
+    "accuracy": 0.9282,
+    "precision_macro": 0.9281,
+    "recall_macro": 0.9259,
+    "recall_por_classe": {
+      "Insufficient_Weight": 0.9057,
+      "Normal_Weight": 0.8772,
+      "Overweight_Level_I": 0.8364,
+      "Overweight_Level_II": 0.9655,
+      "Obesity_Type_I": 0.9286,
+      "Obesity_Type_II": 0.9833,
+      "Obesity_Type_III": 0.9846
+    }
+  },
+  "n_treino": 1669,
+  "n_teste": 418,
+  "classes": [
+    "Insufficient_Weight",
+    "Normal_Weight",
+    "Overweight_Level_I",
+    "Overweight_Level_II",
+    "Obesity_Type_I",
+    "Obesity_Type_II",
+    "Obesity_Type_III"
+  ],
+  "entradas": {
+    "Age": {
+      "tipo": "numerica",
+      "min": 15.0,
+      "max": 61.0
+    },
+    "Height": {
+      "tipo": "numerica",
+      "min": 1.456346,
+      "max": 1.98
+    },
+    "Weight": {
+      "tipo": "numerica",
+      "min": 39.0,
+      "max": 160.639405
+    },
+    "FCVC": {
+      "tipo": "numerica",
+      "min": 1.0,
+      "max": 3.0
+    },
+    "NCP": {
+      "tipo": "numerica",
+      "min": 1.0,
+      "max": 4.0
+    },
+    "CH2O": {
+      "tipo": "numerica",
+      "min": 1.0,
+      "max": 3.0
+    },
+    "FAF": {
+      "tipo": "numerica",
+      "min": 0.0,
+      "max": 3.0
+    },
+    "TUE": {
+      "tipo": "numerica",
+      "min": 0.0,
+      "max": 2.0
+    },
+    "Gender": {
+      "tipo": "categorica",
+      "valores": [
+        "Female",
+        "Male"
+      ]
+    },
+    "family_history_with_overweight": {
+      "tipo": "categorica",
+      "valores": [
+        "no",
+        "yes"
+      ]
+    },
+    "FAVC": {
+      "tipo": "categorica",
+      "valores": [
+        "no",
+        "yes"
+      ]
+    },
+    "CAEC": {
+      "tipo": "categorica",
+      "valores": [
+        "Always",
+        "Frequently",
+        "Sometimes",
+        "no"
+      ]
+    },
+    "SMOKE": {
+      "tipo": "categorica",
+      "valores": [
+        "no",
+        "yes"
+      ]
+    },
+    "SCC": {
+      "tipo": "categorica",
+      "valores": [
+        "no",
+        "yes"
+      ]
+    },
+    "CALC": {
+      "tipo": "categorica",
+      "valores": [
+        "Always",
+        "Frequently",
+        "Sometimes",
+        "no"
+      ]
+    },
+    "MTRANS": {
+      "tipo": "categorica",
+      "valores": [
+        "Automobile",
+        "Bike",
+        "Motorbike",
+        "Public_Transportation",
+        "Walking"
+      ]
+    }
+  },
+  "limpeza": "src/limpeza.py::limpar",
+  "sklearn": "1.9.1"
+}
