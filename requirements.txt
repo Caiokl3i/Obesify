@@ -1,7 +1,9 @@
-ucimlrepo
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-jupyter
+ucimlrepo==0.0.7
+pandas==3.1.1
+numpy==2.5.5
+matplotlib==3.11.2
+seaborn==0.13.2
+# Versão fixa: models/pipeline.joblib foi salvo com o scikit-learn 1.9.1 e pode não abrir em outra versão.
+scikit-learn==1.9.1
+joblib==1.6.0
+jupyter==1.1.1
