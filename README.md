@@ -5,6 +5,8 @@
 **Integrantes:** Ana Clara Silvestre, Caio Victor Santos e Matheus Camarotto.
 **Disciplina:** Machine Learning · TADS · IFMS Campus Três Lagoas
 
+**Vídeo de demonstração:** [demonstracao.mov](demonstracao.mov)
+
 ## Como rodar
 
 ```bash
