@@ -7,3 +7,11 @@ seaborn==0.13.2
 scikit-learn==1.9.1
 joblib==1.6.0
 jupyter==1.1.1
+# Entrega 4: API, interface e testes
+fastapi==0.165.2
+uvicorn==0.56.0
+pydantic==2.14.4
+streamlit==1.68.0
+requests==2.34.2
+httpx==0.28.1
+pytest==9.2.0
