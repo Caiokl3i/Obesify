@@ -3,7 +3,13 @@ pandas==3.1.1
 numpy==2.5.5
 matplotlib==3.11.2
 seaborn==0.13.2
-# Versão fixa: models/pipeline.joblib foi salvo com o scikit-learn 1.9.1 e pode não abrir em outra versão.
 scikit-learn==1.9.1
 joblib==1.6.0
 jupyter==1.1.1
+fastapi==0.165.2
+uvicorn==0.56.0
+pydantic==2.14.4
+streamlit==1.68.0
+requests==2.34.2
+httpx==0.28.1
+pytest==9.2.0
